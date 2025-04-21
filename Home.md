@@ -1,4 +1,4 @@
-# Sen2Cube.at Toolbox
+## Sen2Cube.at Toolbox
 
 The Sen2Cube.at toolbox is an ArcGIS Pro interface for the [Sen2Cube.at platform](https://www.sen2cube.at/).
 
