@@ -1,4 +1,4 @@
-## Step-by-Step Usage Instructions:
+## Step-by-Step Usage Instructions
 
 
 1. **Download the Toolbox**
