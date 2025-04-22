@@ -2,7 +2,7 @@
 
 
 1. **Download the Toolbox**
-    * <a href="https://github.com/Christina1281995/arcpy_toolbox_sen2cube/blob/debugging_toolbox/toolbox_download.zip" download>Download the zip folder here</a>
+    * <a href="https://github.com/Christina1281995/arcpy_toolbox_sen2cube/releases/tag/v0.1">Download the zip from the Release (here)</a>
 
 
 2. **Add the Toolbox in ArcGIS Pro**
